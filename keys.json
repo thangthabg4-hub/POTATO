@@ -1,0 +1,10 @@
+[
+  {
+    "key": "GX-7D-TEST",
+    "expiresAt": "2027-01-07T23:59:59Z"
+  },
+  {
+    "key": "GX-VV-POTATO",
+    "expiresAt": "2099-12-31T23:59:59Z"
+  }
+]
